@@ -1,143 +1,166 @@
 {
- "updated": "2026-11-16 07:39",
+ "updated": "2026-11-23 08:33",
  "hospitals": {
   "서울대병원": {
-   "status": "ok",
-   "count": 913,
-   "time": "2026-11-16 07:27",
-   "searchName": "서울대학교병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:24",
+   "searchName": "서울대학교병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "삼성서울병원": {
-   "status": "ok",
-   "count": 1181,
-   "time": "2026-11-16 07:27",
-   "searchName": "삼성서울병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:24",
+   "searchName": "삼성서울병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "서울아산병원": {
-   "status": "ok",
-   "count": 1431,
-   "time": "2026-11-16 07:27",
-   "searchName": "재단법인아산사회복지재단 서울아산병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:24",
+   "searchName": "재단법인아산사회복지재단 서울아산병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "세브란스병원": {
-   "status": "ok",
-   "count": 1339,
-   "time": "2026-11-16 07:28",
-   "searchName": "연세대학교의과대학세브란스병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:24",
+   "searchName": "연세대학교의과대학세브란스병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "강남세브란스": {
-   "status": "ok",
-   "count": 1083,
-   "time": "2026-11-16 07:28",
-   "searchName": "연세대학교의과대학 강남세브란스병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:24",
+   "searchName": "연세대학교의과대학 강남세브란스병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "서울성모병원": {
-   "status": "ok",
-   "count": 1184,
-   "time": "2026-11-16 07:29",
-   "searchName": "학교법인가톨릭학원가톨릭대학교서울성모병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:25",
+   "searchName": "학교법인가톨릭학원가톨릭대학교서울성모병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "고대안암병원": {
-   "status": "ok",
-   "count": 839,
-   "time": "2026-11-16 07:29",
-   "searchName": "학교법인 고려중앙학원 고려대학교의과대학부속병원(안암병원)"
+   "status": "no_data",
+   "time": "2026-11-23 08:25",
+   "searchName": "학교법인 고려중앙학원 고려대학교의과대학부속병원(안암병원)",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "고대구로병원": {
-   "status": "ok",
-   "count": 1030,
-   "time": "2026-11-16 07:29",
-   "searchName": "고려대학교의과대학부속구로병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:25",
+   "searchName": "고려대학교의과대학부속구로병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "경희대병원": {
-   "status": "ok",
-   "count": 491,
-   "time": "2026-11-16 07:29",
-   "searchName": "경희대학교병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:25",
+   "searchName": "경희대학교병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "한양대병원": {
-   "status": "ok",
-   "count": 666,
-   "time": "2026-11-16 07:29",
-   "searchName": "한양대학교병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:25",
+   "searchName": "한양대학교병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "중앙대병원": {
-   "status": "ok",
-   "count": 732,
-   "time": "2026-11-16 07:29",
-   "searchName": "중앙대학교병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:26",
+   "searchName": "중앙대학교병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "목동병원": {
-   "status": "ok",
-   "count": 747,
-   "time": "2026-11-16 07:30",
-   "searchName": "이화여자대학교의과대학부속목동병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:26",
+   "searchName": "이화여자대학교의과대학부속목동병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "강북삼성병원": {
-   "status": "ok",
-   "count": 1277,
-   "time": "2026-11-16 07:30",
-   "searchName": "강북삼성병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:26",
+   "searchName": "강북삼성병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "건국대병원": {
-   "status": "ok",
-   "count": 509,
-   "time": "2026-11-16 07:31",
-   "searchName": "건국대학교병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:26",
+   "searchName": "건국대학교병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "한림성심병원": {
-   "status": "ok",
-   "count": 691,
-   "time": "2026-11-16 07:31",
-   "searchName": "한림대학교성심병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:26",
+   "searchName": "한림대학교성심병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "아주대병원": {
-   "status": "ok",
-   "count": 962,
-   "time": "2026-11-16 07:31",
-   "searchName": "아주대학교병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:26",
+   "searchName": "아주대학교병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "분당서울대병원": {
-   "status": "ok",
-   "count": 1160,
-   "time": "2026-11-16 07:31",
-   "searchName": "분당서울대학교병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:26",
+   "searchName": "분당서울대학교병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "길병원": {
-   "status": "ok",
-   "count": 801,
-   "time": "2026-11-16 07:32",
-   "searchName": "의료법인 길의료재단 길병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:26",
+   "searchName": "의료법인 길의료재단 길병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "인하대병원": {
-   "status": "ok",
-   "count": 1216,
-   "time": "2026-11-16 07:32",
-   "searchName": "인하대학교의과대학부속병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:26",
+   "searchName": "인하대학교의과대학부속병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "고대안산병원": {
-   "status": "ok",
-   "count": 1075,
-   "time": "2026-11-16 07:32",
-   "searchName": "고려대학교의과대학부속안산병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:26",
+   "searchName": "고려대학교의과대학부속안산병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "성빈센트병원": {
-   "status": "ok",
-   "count": 841,
-   "time": "2026-11-16 07:33",
-   "searchName": "가톨릭대학교 성빈센트병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:26",
+   "searchName": "가톨릭대학교 성빈센트병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "인천성모병원": {
-   "status": "ok",
-   "count": 868,
-   "time": "2026-11-16 07:33",
-   "searchName": "가톨릭대학교인천성모병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:27",
+   "searchName": "가톨릭대학교인천성모병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "순천향부천병원": {
-   "status": "ok",
-   "count": 990,
-   "time": "2026-11-16 07:33",
-   "searchName": "순천향대학교부속부천병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:27",
+   "searchName": "순천향대학교부속부천병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "부천성모병원": {
    "status": "ok",
@@ -158,148 +181,172 @@
    "searchName": "국립암센터"
   },
   "강릉아산병원": {
-   "status": "ok",
-   "count": 497,
-   "time": "2026-11-16 07:33",
-   "searchName": "강릉아산병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:27",
+   "searchName": "강릉아산병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "원주세브란스": {
-   "status": "ok",
-   "count": 799,
-   "time": "2026-11-16 07:34",
-   "searchName": "연세대학교 원주세브란스기독병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:28",
+   "searchName": "연세대학교 원주세브란스기독병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "충북대병원": {
-   "status": "ok",
-   "count": 674,
-   "time": "2026-11-16 07:34",
-   "searchName": "충북대학교병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:28",
+   "searchName": "충북대학교병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "단국대병원": {
-   "status": "ok",
-   "count": 650,
-   "time": "2026-11-16 07:34",
-   "searchName": "단국대학교의과대학부속병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:28",
+   "searchName": "단국대학교의과대학부속병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "충남대병원": {
-   "status": "ok",
-   "count": 839,
-   "time": "2026-11-16 07:34",
-   "searchName": "충남대학교병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:29",
+   "searchName": "충남대학교병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "건양대병원": {
-   "status": "ok",
-   "count": 997,
-   "time": "2026-11-16 07:34",
-   "searchName": "학교법인 건양교육재단 건양대학교병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:29",
+   "searchName": "학교법인 건양교육재단 건양대학교병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "원광대병원": {
-   "status": "ok",
-   "count": 827,
-   "time": "2026-11-16 07:35",
-   "searchName": "원광대학교병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:30",
+   "searchName": "원광대학교병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "전북대병원": {
-   "status": "ok",
-   "count": 790,
-   "time": "2026-11-16 07:35",
-   "searchName": "전북대학교병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:30",
+   "searchName": "전북대학교병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "전남대병원": {
-   "status": "ok",
-   "count": 1000,
-   "time": "2026-11-16 07:35",
-   "searchName": "전남대학교병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:30",
+   "searchName": "전남대학교병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "조선대병원": {
-   "status": "ok",
-   "count": 410,
-   "time": "2026-11-16 07:35",
-   "searchName": "조선대학교병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:30",
+   "searchName": "조선대학교병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "화순전남대병원": {
-   "status": "ok",
-   "count": 777,
-   "time": "2026-11-16 07:35",
-   "searchName": "화순전남대학교병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:30",
+   "searchName": "화순전남대학교병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "경북대병원": {
-   "status": "ok",
-   "count": 507,
-   "time": "2026-11-16 07:35",
-   "searchName": "경북대학교병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:31",
+   "searchName": "경북대학교병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "계명대동산병원": {
-   "status": "ok",
-   "count": 1371,
-   "time": "2026-11-16 07:36",
-   "searchName": "계명대학교동산병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:31",
+   "searchName": "계명대학교동산병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "대구가톨릭대병원": {
-   "status": "ok",
-   "count": 884,
-   "time": "2026-11-16 07:36",
-   "searchName": "대구가톨릭대학교병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:31",
+   "searchName": "대구가톨릭대학교병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "영남대병원": {
-   "status": "ok",
-   "count": 943,
-   "time": "2026-11-16 07:36",
-   "searchName": "영남대학교병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:32",
+   "searchName": "영남대학교병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "칠곡경북대병원": {
-   "status": "ok",
-   "count": 514,
-   "time": "2026-11-16 07:37",
-   "searchName": "칠곡경북대학교병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:32",
+   "searchName": "칠곡경북대학교병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "고신대복음병원": {
-   "status": "ok",
-   "count": 1035,
-   "time": "2026-11-16 07:37",
-   "searchName": "고신대학교복음병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:32",
+   "searchName": "고신대학교복음병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "동아대병원": {
-   "status": "ok",
-   "count": 664,
-   "time": "2026-11-16 07:37",
-   "searchName": "동아대학교병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:32",
+   "searchName": "동아대학교병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "부산대병원": {
-   "status": "ok",
-   "count": 651,
-   "time": "2026-11-16 07:37",
-   "searchName": "부산대학교병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:33",
+   "searchName": "부산대학교병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "양산부산대병원": {
-   "status": "ok",
-   "count": 608,
-   "time": "2026-11-16 07:38",
-   "searchName": "양산부산대학교병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:33",
+   "searchName": "양산부산대학교병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "인제대부산백병원": {
-   "status": "ok",
-   "count": 830,
-   "time": "2026-11-16 07:38",
-   "searchName": "인제대학교부산백병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:33",
+   "searchName": "인제대학교부산백병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "울산대병원": {
-   "status": "ok",
-   "count": 812,
-   "time": "2026-11-16 07:38",
-   "searchName": "학교법인 울산공업학원 울산대학교병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:33",
+   "searchName": "학교법인 울산공업학원 울산대학교병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "경상국립대병원": {
-   "status": "ok",
-   "count": 787,
-   "time": "2026-11-16 07:38",
-   "searchName": "경상국립대학교병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:33",
+   "searchName": "경상국립대학교병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   },
   "삼성창원병원": {
-   "status": "ok",
-   "count": 1250,
-   "time": "2026-11-16 07:39",
-   "searchName": "학교법인성균관대학삼성창원병원"
+   "status": "no_data",
+   "time": "2026-11-23 08:33",
+   "searchName": "학교법인성균관대학삼성창원병원",
+   "suggestions": [],
+   "note": "검색명으로 조회된 데이터가 없습니다. suggestions 가 있으면 그 이름을 hospitals.json 의 searchName 에 넣어 보세요."
   }
  }
 }
